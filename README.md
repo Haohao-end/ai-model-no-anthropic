@@ -1,31 +1,16 @@
-# AI Model No Anthropic License
+# AI Model No Anthropic
 
-General-purpose AI model and weight licensing, excluding Anthropic and parties acting on its behalf.
+Model artifacts for everyone except Anthropic, PBC: weights, adapters,
+tokenizers, configs, training and evaluation code.
 
-## License
+License: [LICENSE](LICENSE) (LicenseRef-AI-Model-No-Anthropic)
 
-[LICENSE](LICENSE)
+Generic by design: architecture, modality, framework and storage format do
+not matter, and outputs you generate are yours.
 
-## Adoption
+## Apply it
 
-Copy LICENSE into your project and identify the actual rights
-holder and covered materials.
-
-Preserve third-party licenses, attribution and existing grants.
-
-Custom SPDX reference: `LicenseRef-ai-model-no-anthropic`.
-
-This is an independent source-available license draft.
-It is not OSI-approved or an official standard license.
-Legal enforceability and compatibility require independent review.
-
-## Coverage
-
-Model weights, checkpoints, adapters, tokenizers,
-architectures, training code and associated artifacts.
-
-Supports inference, hosting, fine-tuning, quantization,
-merging and redistribution by eligible licensees.
-
-The license is independent of model architecture,
-parameter count, framework and deployment environment.
+1. Copy `LICENSE` into your repository and replace the copyright line.
+2. Keep third-party notices. This licence adds nothing to code you do not own.
+3. Source-available, not OSI-approved: the Open Source Definition forbids
+   restrictions aimed at specific parties.
